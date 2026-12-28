@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+fruit-classifier/
+
+# Dataset and cache
+data/
+cache_dir/
+
+# Trained models
+*.pth
+*.pt
+*.onnx
+*.png
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
